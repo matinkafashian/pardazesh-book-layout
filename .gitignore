@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/outputs/
+!/outputs/Pardazesh/
+!/outputs/Pardazesh/*.py
+!/outputs/Pardazesh/*.pyw
+!/outputs/Pardazesh/*.ps1
+!/work/
+!/work/political/
+!/work/political/build.py
